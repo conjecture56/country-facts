@@ -1,0 +1,41 @@
+[project]
+name = "country-facts"
+version = "0.1.0"
+description = "Análisis, medición y comparación exploratoria entre países a partir de datos públicos armonizados."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=1.1.0",
+    "httpx>=0.27.0",
+    "ipykernel>=6.29.0",
+    "jupyterlab>=4.2.0",
+    "jupytext>=1.16.0",
+    "matplotlib>=3.9.0",
+    "pandas>=2.2.0",
+    "pyarrow>=17.0.0",
+    "seaborn>=0.13.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/country_facts"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "ruff>=0.8.0",
+]
