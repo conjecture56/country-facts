@@ -1,0 +1,39 @@
+# Python / packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Jupyter & Jupytext (version .py:percent, ignore .ipynb)
+.ipynb_checkpoints/
+*.ipynb
+.jupyter_ystore.db*
+.virtual_documents/
+
+# Local data & generated outputs (never commit raw/processed datasets by default)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+reports/figures/*
+!reports/figures/.gitkeep
+*.duckdb
+*.duckdb.wal
+
+# Environment & OS
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
